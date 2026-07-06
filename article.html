@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Artikel — Al-Kasyif Gallery</title>
+<meta name="description" content="Catatan kuratorial dan artikel seputar pameran Al-Kasyif Gallery.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Work+Sans:wght@400;500;600&family=Cormorant+Garamond:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<header class="navbar">
+  <div class="container navbar-inner">
+    <a href="index.html" class="brand">Al-Kasyif<span> </span>Gallery</a>
+    <nav>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html">Beranda</a></li>
+        <li><a href="gallery.html">Galeri</a></li>
+        <li><a href="article.html" class="active">Artikel</a></li>
+        <li>
+          <button class="theme-toggle" id="theme-toggle" aria-label="Ganti tema gelap/terang">
+            <span class="icon">☾</span><span class="label">Mode Gelap</span>
+          </button>
+        </li>
+      </ul>
+    </nav>
+    <button class="nav-toggle" id="nav-toggle" aria-label="Buka menu" aria-expanded="false">☰</button>
+  </div>
+</header>
+
+<section class="section container">
+  <span class="eyebrow">Catatan Kuratorial</span>
+  <h1 style="margin-bottom:14px;">Artikel</h1>
+  <p style="color:var(--muted); max-width:60ch; margin-bottom:40px;">
+    Sedikit coretan dari para pemikir dalam MA Al-Kasyif.
+  </p>
+
+  <!-- ====== DAFTAR ARTIKEL — SALIN <article class="article-card"> UNTUK MENAMBAH ARTIKEL BARU ====== -->
+  <div class="article-list">
+
+    <article class="article-card">
+      <a href="article-detail.html">
+        <div class="thumb">
+          <img src="assets/img/artikel-1.jpg" alt="Proses kurasi pameran Al-Kasyif">
+        </div>
+      </a>
+      <div class="body">
+        <span class="date">12 Agustus 2024</span>
+        <h3><a href="article-detail.html">Di Balik Kurasi: Menyusun Pameran Sementara</a></h3>
+        <p>Catatan singkat tentang bagaimana tema dan urutan karya pameran ini disusun.</p>
+        <a href="article-detail.html" class="read-more">Baca selengkapnya →</a>
+      </div>
+    </article>
+
+    <article class="article-card">
+      <a href="article-detail.html">
+        <div class="thumb">
+          <img src="assets/img/artikel-2.jpg" alt="Wawancara seniman">
+        </div>
+      </a>
+      <div class="body">
+        <span class="date">03 Agustus 2024</span>
+        <h3><a href="article-detail.html">Percakapan Singkat dengan Seniman Peserta</a></h3>
+        <p>Sepenggal wawancara mengenai inspirasi dan proses kreatif di balik karya.</p>
+        <a href="article-detail.html" class="read-more">Baca selengkapnya →</a>
+      </div>
+    </article>
+
+    <article class="article-card">
+      <a href="article-detail.html">
+        <div class="thumb">
+          <img src="assets/img/artikel-3.jpg" alt="Panduan mengunjungi pameran">
+        </div>
+      </a>
+      <div class="body">
+        <span class="date">28 Juli 2024</span>
+        <h3><a href="article-detail.html">Panduan Singkat Mengunjungi Pameran</a></h3>
+        <p>Jam buka, rute ruang pamer, dan tips menikmati karya secara maksimal.</p>
+        <a href="article-detail.html" class="read-more">Baca selengkapnya →</a>
+      </div>
+    </article>
+
+  </div>
+  <!-- ====== AKHIR DAFTAR ARTIKEL ====== -->
+
+</section>
+
+<footer class="footer">
+  <div class="container footer-inner">
+    <span>© 2024 Al-Kasyif Gallery. Pameran sementara.</span>
+
+  </div>
+</footer>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>

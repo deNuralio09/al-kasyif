@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Al-Kasyif Gallery — Pameran Seni Sementara</title>
+<meta name="description" content="Al-Kasyif Gallery, pameran seni sementara: galeri karya dan catatan kuratorial.">
+
+
+<link rel="preconnect" href="https://fonts.google.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Work+Sans:wght@400;500;600&family=Cormorant+Garamond:wght@400;500;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<!-- NAVBAR-->
+<header class="navbar">
+  <div class="container navbar-inner">
+    <a href="index.html" class="brand">Al-Kasyif<span> </span>Gallery</a>
+
+    <nav>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html" class="active">Beranda</a></li>
+        <li><a href="gallery.html">Galeri</a></li>
+        <li><a href="article.html">Artikel</a></li>
+        <li>
+          <button class="theme-toggle" id="theme-toggle" aria-label="Ganti tema gelap/terang">
+            <span class="icon">☾</span><span class="label">Mode Gelap</span>
+          </button>
+        </li>
+      </ul>
+    </nav>
+
+    <button class="nav-toggle" id="nav-toggle" aria-label="Buka menu" aria-expanded="false">☰</button>
+  </div>
+</header>
+
+<!--HERO-->
+<section class="hero">
+  <div class="container hero-grid">
+    <div>
+      <span class="eyebrow">Pameran Seni Siswa/Siswi</span>
+      <h1 "><em>Menyingkap rupa,<br>menyimpan makna.</em></h1>
+      <p class="lead">
+        Al-Kasyif Gallery menghadirkan karya-karya dari para siswa/i MA Al-Kasyif,
+        dalam ruang pamer yang berkelas. <br>sebuah jeda untuk melihat lebih dekat
+        apa yang biasanya terlewat.
+      </p>
+      <div class="hero-actions">
+        <a href="gallery.html" class="btn btn-primary">Lihat Galeri</a>
+        <a href="article.html" class="btn btn-ghost">Baca Artikel</a>
+      </div>
+    </div>
+
+    <div class="hero-frame">
+      <!-- Ganti dengan foto utama pameran -->
+      <img src="assets/img/lks-ls.jpg" alt="Karya utama pameran Al-Kasyif Gallery">
+      <span class="plate">Pameran · 2026</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============ HIGHLIGHT GALERI ============ -->
+<section class="section container">
+  <div class="section-head">
+    <div>
+      <span class="eyebrow">Sorotan</span>
+      <h2>Karya Pilihan</h2>
+    </div>
+    <p>Tiga karya yang mewakili arah kuratorial pameran kali ini.</p>
+  </div>
+
+  <div class="gallery-grid" id="gallery-grid-home">
+    <!-- Diisi otomatis oleh main.js dari GALLERY_DATA -->
+  </div>
+
+  <div style="margin-top: 32px; text-align:center;">
+    <a href="gallery.html" class="btn btn-ghost">Lihat Semua Karya →</a>
+  </div>
+</section>
+
+<!-- ============ LIGHTBOX (dipakai bersama oleh semua halaman galeri) ============ -->
+<div class="lightbox" id="lightbox">
+  <button class="lightbox-nav lightbox-prev" id="lightbox-prev" aria-label="Karya sebelumnya">←</button>
+  <div class="lightbox-inner">
+    <img src="" alt="" id="lightbox-img">
+    <div class="lightbox-caption">
+      <div>
+        <div class="no" id="lightbox-no"></div>
+        <div class="title" id="lightbox-title" style="font-family:var(--font-display); font-size:1rem;"></div>
+        <div class="medium" id="lightbox-medium" style="color:var(--muted); font-size:0.85rem;"></div>
+      </div>
+    </div>
+  </div>
+  <button class="lightbox-nav lightbox-next" id="lightbox-next" aria-label="Karya berikutnya">→</button>
+  <button class="lightbox-close" id="lightbox-close" aria-label="Tutup">✕</button>
+</div>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="container footer-inner">
+    <span>© 2024 Al-Kasyif Gallery.</span>
+
+  </div>
+</footer>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>
